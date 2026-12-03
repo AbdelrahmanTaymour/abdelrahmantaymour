@@ -9,7 +9,7 @@ I'm a recent Computer Science graduate with expertise in C#, JavaScript, React.j
 </p>
 
 <div align='center'>
-  <a href="https://drive.google.com/file/d/1FdCHy5akpyZC_i-z6aEH5w2kHZhJIlzw/view?usp=sharing" alt="Abdelrahman Taymour Resume">My Resume</a>
+  <a href="https://drive.google.com/file/d/1iIN7tULs7uLp8ih7iOyuKwHOvEB9n5QD/view" alt="Abdelrahman Taymour Resume">My Resume</a>
 </div>
 
 <div align='center'>
